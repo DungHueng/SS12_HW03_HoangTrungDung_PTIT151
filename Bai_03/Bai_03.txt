@@ -1,0 +1,132 @@
+# Prompt Sinh mã nguồn Backend Spring Boot từ tài liệu SRS
+
+Bạn hãy đóng vai **Senior Backend Developer** với **hơn 10 năm kinh nghiệm** trong các công nghệ:
+
+- Java
+- Spring Boot
+- REST API
+- Spring Data JPA
+- Hibernate
+- Bean Validation
+
+Dựa trên **tài liệu Software Requirements Specification (SRS) đã được phê duyệt và tạo trước đó trong cuộc hội thoại này**, hãy triển khai phần **Backend** cho hệ thống **API Đăng ký tài khoản ngân hàng cơ bản (Basic Account Registration API)**.
+
+Nếu còn thiếu bất kỳ yêu cầu nào, hãy suy luận hợp lý từ tài liệu SRS và ghi rõ đó là **Assumption (Giả định)**.
+
+======================================================================
+ĐẶC TẢ API
+======================================================================
+
+Request bao gồm:
+
+- fullName
+- phone
+- email
+- citizenId (12 chữ số)
+
+Response bao gồm:
+
+- accountId
+- accountNumber
+- status (PENDING / ACTIVE)
+
+======================================================================
+YÊU CẦU TRIỂN KHAI
+======================================================================
+
+Hãy sinh toàn bộ một dự án Spring Boot theo mô hình kiến trúc phân tầng (Layered Architecture).
+
+======================================================================
+CẤU TRÚC DỰ ÁN
+======================================================================
+
+Bao gồm đầy đủ các thành phần:
+
+- Entity
+- DTO
+    - Request
+    - Response
+- Repository
+- Service Interface
+- Service Implementation
+- Controller
+- Exception Handling
+- Validation
+
+======================================================================
+YÊU CẦU CÔNG NGHỆ
+======================================================================
+
+Sử dụng:
+
+- Spring Boot 3.x
+- Spring Web
+- Spring Data JPA
+- Jakarta Validation
+- Lombok
+
+======================================================================
+YÊU CẦU VALIDATION
+======================================================================
+
+Áp dụng đầy đủ các annotation:
+
+- @NotBlank
+- @Email
+- @Pattern cho citizenId gồm đúng 12 chữ số
+- Validation cho số điện thoại
+- Thông báo lỗi (Validation Message) rõ ràng, dễ hiểu
+
+======================================================================
+CẦN SINH ĐẦY ĐỦ
+======================================================================
+
+Sinh đầy đủ các thành phần sau:
+
+- REST API Endpoint
+- Request DTO
+- Response DTO
+- Entity Mapping
+- Repository
+- Service Interface
+- Service Implementation
+- Controller
+- Global Exception Handler
+- Ví dụ JSON Request
+- Ví dụ JSON Response
+
+======================================================================
+CHẤT LƯỢNG MÃ NGUỒN
+======================================================================
+
+Đối với toàn bộ mã nguồn:
+
+- Thêm JavaDoc cho tất cả các class.
+- Thêm JavaDoc cho tất cả các phương thức public.
+- Thêm comment bằng tiếng Việt cho các đoạn xử lý nghiệp vụ quan trọng.
+- Tuân thủ quy tắc đặt tên chuẩn của Java.
+- Thiết kế theo Clean Architecture.
+- Mã nguồn phải sẵn sàng đưa vào môi trường Production và dễ dàng bảo trì.
+
+======================================================================
+BONUS
+======================================================================
+
+Sinh sơ đồ kiến trúc bằng Mermaid mô tả luồng xử lý:
+
+Client
+→ Controller
+→ Service
+→ Repository
+→ Database
+
+======================================================================
+YÊU CẦU ĐỊNH DẠNG KẾT QUẢ
+======================================================================
+
+- Giải thích toàn bộ bằng tiếng Việt.
+- Toàn bộ mã nguồn vẫn phải giữ nguyên bằng ngôn ngữ Java.
+- Trả về từng file riêng biệt.
+- Tiêu đề của mỗi phần phải là tên file tương ứng.
+- Tất cả mã nguồn phải được đặt trong Markdown Code Block.
+- Đảm bảo dự án có thể biên dịch thành công sau khi thêm đầy đủ các dependencies.
